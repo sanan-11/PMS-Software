@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+/frontend/node_modules/
+/backend/node_modules/
+
+# next.js build outputs
+/frontend/.next/
+/frontend/out/
+/frontend/tsconfig.tsbuildinfo
+/frontend/next-env.d.ts
+
+# production build & env files
+.env
+.env*.local
+/backend/.env
+/frontend/.env.local
+
+# large zip archives / packaging
+/*.zip
+
+# logs & temporary files
+*.log
+/scratch/
+.DS_Store
+passenger_crash.log
